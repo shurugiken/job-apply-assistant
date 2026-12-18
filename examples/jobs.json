@@ -1,0 +1,23 @@
+[
+  {
+    "id": "north", "employer": "Northwind Clinic", "title": "IT Support Specialist",
+    "place": "Remote", "lane": "IT", "hourly": 27, "adapter": "greenhouse",
+    "url": "https://northwind.example.invalid/support", "phone": "202-555-0116",
+    "contact": "Hiring desk", "description": "Help staff with device setup and support tickets."
+  },
+  {
+    "id": "blue", "employer": "Bluegate Logistics", "title": "Service Desk Analyst",
+    "place": "Remote", "lane": "IT", "hourly": 18, "adapter": "lever",
+    "url": "https://bluegate.example.invalid/desk"
+  },
+  {
+    "id": "bay", "employer": "Bayleaf Archive", "title": "Security Analyst",
+    "place": "Lakewood", "lane": "Security", "hourly": 31, "adapter": "ashby",
+    "url": "https://bayleaf.example.invalid/analyst"
+  },
+  {
+    "id": "hill", "employer": "Hilltop Maps", "title": "Cartographer",
+    "place": "Remote", "lane": "Mapping", "hourly": 25, "adapter": "smartrecruiters",
+    "url": "https://hilltop.example.invalid/maps"
+  }
+]

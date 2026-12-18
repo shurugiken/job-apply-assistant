@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Application review | Northwind Clinic</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin:0; background:#eef3f4; color:#183441; font:16px/1.5 "Segoe UI",Arial,sans-serif }
+  header,main,footer,.brand,.note { display:flex; align-items:center }
+  header,footer { justify-content:space-between }
+  header { background:white; padding:20px max(6%,calc((100% - 1030px)/2)); border-bottom:1px solid #dae4e6 }
+  .brand { gap:11px; font-size:21px; font-weight:650; letter-spacing:-.6px }
+  header small { color:#47606a; font-weight:600; letter-spacing:.25px }
+  main { align-items:stretch; max-width:1030px; margin:42px auto; border-radius:18px;
+         overflow:hidden; box-shadow:0 12px 36px #173b4610; background:white }
+  aside { width:33%; background:#153846; color:white; position:relative; padding:41px 34px 180px }
+  aside svg { position:absolute; left:0; bottom:0; width:100% }
+  h1,h2,p { margin:0 }
+  h1 { font-size:35px; line-height:1.16; letter-spacing:-1.1px; margin:16px 0 18px }
+  aside p { color:#d3e5e9; line-height:1.6 }
+  .eyebrow { font-size:12px; letter-spacing:2px; font-weight:700; color:#8be3ca }
+  .status { margin-top:40px; border-top:1px solid #42616d; padding-top:24px }
+  .status strong { display:block; margin-bottom:7px }
+  .status p { font-size:15px }
+  section { flex:1; padding:33px 42px 32px; min-width:0 }
+  h2 { font-size:26px; letter-spacing:-.65px }
+  .note { gap:9px; font-size:14px; color:#41615f; margin:5px 0 24px }
+  .note:before { content:""; border:2px solid #13836b; width:10px; height:10px; border-radius:4px }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px 22px }
+  label { display:block; font-size:14px; font-weight:600 }
+  input,textarea,select { display:block; width:100%; margin:7px 0 0; font:400 15px/1.42 "Segoe UI",Arial,sans-serif;
+    border:1px solid #bccdd0; border-radius:7px; padding:10px 12px; color:#173744; background:white }
+  input,select { height:42px }
+  input:focus,textarea:focus,select:focus { box-shadow:0 0 0 6px #bfdfef }
+  textarea { height:196px; resize:vertical }
+  .full { grid-column:1/-1 }
+  .pending { float:right; font-size:12px; color:#955010 }
+  footer { margin-top:24px; border-top:1px solid #e0e9e9; padding-top:22px; gap:10px }
+  footer span { color:#4f6571; font-size:14px }
+  button { border:none; border-radius:8px; background:#183d4c; color:white; font:600 15px "Segoe UI",Arial,sans-serif;
+           padding:13px 21px; cursor:pointer }
+  @media(max-width:880px) {
+    main { margin:16px; flex-direction:column }
+    aside { width:100%; padding:26px }
+    aside svg { display:none }
+    .status { margin-top:18px; padding-top:15px }
+    section { padding:25px }
+  }
+  @media(max-width:580px) {
+    .grid { grid-template-columns:1fr }
+    header,footer { flex-wrap:wrap; gap:8px }
+    textarea { height:300px }
+  }
+</style>
+<header>
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+    <rect width="36" height="36" rx="10" fill="#117963"/>
+    <path d="M18 4L21 15 32 18 21 21 18 32 15 21 4 18 15 15Z" fill="#fff"/>
+  </svg>Northwind Clinic</div>
+  <small>Local demo &nbsp; / &nbsp; Fictional application</small>
+</header>
+<main>
+  <aside>
+    <div class="eyebrow">OPEN POSITION</div>
+    <h1>IT Support<br>Specialist</h1>
+    <p>Remote &nbsp; &middot; &nbsp; $27 per hour</p>
+    <div class="status">
+      <strong>Ready for your review</strong>
+      <p>Check each answer and edit the letter. Choose a start date before you finish.</p>
+    </div>
+    <svg viewBox="0 0 340 223" aria-hidden="true">
+      <circle cx="236" cy="68" r="37" fill="#f5cf86"/>
+      <path d="M0 129L90 50 156 109 208 87 340 166V223H0Z" fill="#38707a"/>
+      <path d="M0 174L138 88 213 163 303 110 340 120V223H0Z" fill="#287072"/>
+      <path d="M0 129Q100 211 201 168T340 155V223H0Z" fill="#349687"/>
+      <path d="M0 176Q88 151 175 191T340 165V223H0Z" fill="#5fb8a6"/>
+      <path d="M0 197Q108 241 340 188V223H0Z" fill="#9bd5bf"/>
+    </svg>
+  </aside>
+  <section>
+    <h2>Your application</h2>
+    <p class="note">Green outlines show answers filled for you.</p>
+    <form id="application-form" method="post">
+      <div class="grid">
+        <label>First name<input required name="first_name"></label>
+        <label>Last name<input required name="last_name"></label>
+        <label>Email<input type="email" required name="email"></label>
+        <label>Phone<input type="tel" name="phone"></label>
+        <label>Preferred shift<select name="shift"><option value="">Choose a shift</option>
+          <option>Day</option><option>Evening</option></select></label>
+        <div><span class="pending">Your input</span><label>When can you start?<input required name="start" type="date"></label></div>
+        <label class="full">Cover letter<textarea name="cover"></textarea></label>
+      </div>
+      <footer><span>Demo only. Nothing will be sent.</span><button type="submit">Submit application</button></footer>
+    </form>
+  </section>
+</main>
+</html>

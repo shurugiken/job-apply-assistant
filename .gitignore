@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+private/
+demo-output/
+review/
+*.sqlite3*
+*.csv
+!examples/*.csv

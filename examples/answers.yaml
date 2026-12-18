@@ -1,0 +1,40 @@
+screen:
+  hourly_floor: 24
+  places: [Remote, Windfall]
+  lanes: [IT, Security]
+entries:
+  - key: name
+    question_patterns: [Full name, Your name]
+    answer: Jordan Rivera
+    source: owner-approved
+    approved_on: 2026-12-01
+  - key: first
+    question_patterns: [First name, Given name]
+    answer: Jordan
+    source: owner-approved
+    approved_on: 2026-12-01
+  - key: last
+    question_patterns: [Last name, Family name]
+    answer: Rivera
+    source: owner-approved
+    approved_on: 2026-12-01
+  - key: email
+    question_patterns: [Email, Email address]
+    answer: jordan@example.invalid
+    source: owner-approved
+    approved_on: 2026-12-01
+  - key: phone
+    question_patterns: [Phone, Phone number]
+    answer: 202-555-0144
+    source: owner-approved
+    approved_on: 2026-12-01
+  - key: shift
+    question_patterns: [Preferred shift]
+    answer: Day
+    source: owner-approved
+    approved_on: 2026-12-01
+  - key: cover
+    question_patterns: [Cover letter, Letter of interest]
+    answer: "{draft}"
+    source: owner-approved
+    approved_on: 2026-12-01
